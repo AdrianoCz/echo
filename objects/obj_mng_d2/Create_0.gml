@@ -1,4 +1,6 @@
 // obj_minigame_filtro - Evento CREATE
+stop_player();
+
 if (!variable_instance_exists(id, "dia")) dia = 1;
 
 gui_w = 1366;

@@ -1,3 +1,4 @@
+global.can_pause = true;
 my_velocty = 4;
 facing_direction = 1;
 current_text = "";

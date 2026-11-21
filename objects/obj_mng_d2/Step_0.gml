@@ -1,9 +1,12 @@
 // obj_minigame_filtro - Evento STEP
+obj_player.is_paused = true;
+can_pause = false;
+
 var _dt = min(delta_time / 1000000, 0.1);   // independe da queda de FPS
 var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
 
-spawn_rate += 0.01/60
+spawn_rate += 0.0333/(_dt * 3000)
 // Efeitos visuais decaem sempre
 flash = max(0, flash - _dt * 2);
 
@@ -35,6 +38,7 @@ if (estado == "jogando") {
             if (_fora) {
                 array_delete(pensamentos, arrastando, 1);
                 removidos++;
+				audio_play_sound(ball_destroyed, 1 , false)
             }
             arrastando = -1;
         }

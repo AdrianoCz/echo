@@ -5,6 +5,7 @@
 // Como criar:
 //   var _m = instance_create_depth(0, 0, -1000, obj_minigame_sintonizador);
 //   _m.dia = global.dia;   // opcional (1 a 5)
+stop_player();
 
 if (!variable_instance_exists(id, "dia")) dia = 1;
 
