@@ -10,6 +10,7 @@ if(is_fading_out){
 } else{
 	image_alpha = lerp(1, 0, timer/fade_length);
 	if(timer == fade_length){
+		if cutscene != noone instance_create_depth(0,0,1,cutscene)
 		instance_destroy();
 	}
 }

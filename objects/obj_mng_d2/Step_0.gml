@@ -1,6 +1,7 @@
 // obj_minigame_filtro - Evento STEP
 obj_player.is_paused = true;
-can_pause = false;
+global.can_pause = false;
+
 
 var _dt = min(delta_time / 1000000, 0.1);   // independe da queda de FPS
 var _mx = device_mouse_x_to_gui(0);

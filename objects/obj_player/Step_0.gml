@@ -16,7 +16,7 @@ function get_character_choice_index(_value, _index){
 }
 		image_xscale = 1.333;
 	image_yscale = 1.333;
-if (keyboard_check(vk_shift)){
+if (keyboard_check(vk_shift) && hinput !=0 || keyboard_check(vk_shift) && vinput !=0){
 	my_velocty = 2;
 	image_speed = 1.5;
 } else {
@@ -110,27 +110,27 @@ if (keyboard_check_pressed(ord("E"))) {
 				current_text_line++;
 			} else if (current_text_index != string_length(current_text[current_text_line]) && current_text_line + 1 == array_length(current_text) ){
 				npc_colliding.has_interacted = true;
-				array_push(decision_manager.has_interacted_list, current_npc_id)
+				array_push(decision_manager.has_interacted_list, string(npc_colliding.id))
 			if(currently_talking.on_interaction_effect != "nofunc"){
 			currently_talking.on_interaction_effect();
 			currently_talking.has_applied_effect = true;
-			array_push(decision_manager.applied_effect_list, current_npc_id);
+			array_push(decision_manager.applied_effect_list, string(npc_colliding.id));
 		} 
 			cleanse(self)
 		}
 	} else if(current_text[current_text_line][0] == "choice"){
 
-			array_push(decision_manager.lasting_choices,[current_npc_id,current_text[current_text_line][1] ,current_choice ])
+			array_push(decision_manager.lasting_choices,[string(npc_colliding.id),current_text[current_text_line][1] ,current_choice ])
 			current_choice = 0;
 			if (current_text_line + 1 != array_length(current_text)){
 			current_text_line++;
 			} else if (current_text_index != string_length(current_text[current_text_line]) && current_text_line + 1 == array_length(current_text) ){
 			npc_colliding.has_interacted = true;
-			array_push(decision_manager.has_interacted_list, current_npc_id)
+			array_push(decision_manager.has_interacted_list, string(npc_colliding.id))
 			if(currently_talking.on_interaction_effect != "nofunc"){
 				currently_talking.on_interaction_effect();
 				currently_talking.has_applied_effect = true;
-				array_push(decision_manager.applied_effect_list, current_npc_id);
+				array_push(decision_manager.applied_effect_list, string(npc_colliding.id));
 			} 
 			cleanse(self)
 			
@@ -143,11 +143,11 @@ if (keyboard_check_pressed(ord("E"))) {
 				current_text_line++;
 			} else if (current_text_index != string_length(current_text[current_text_line]) && current_text_line + 1 == array_length(current_text) ){
 				npc_colliding.has_interacted = true;
-				array_push(decision_manager.has_interacted_list, current_npc_id)
+				array_push(decision_manager.has_interacted_list, string(npc_colliding.id))
 				if(currently_talking.on_interaction_effect != "nofunc"){
 				currently_talking.on_interaction_effect();
 				currently_talking.has_applied_effect = true;
-				array_push(decision_manager.applied_effect_list, current_npc_id);
+				array_push(decision_manager.applied_effect_list, string(npc_colliding.id));
 				} 
 			cleanse(self)
 		}

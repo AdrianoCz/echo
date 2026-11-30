@@ -14,16 +14,18 @@ function get_interaction_result(_searched_interaction) {
 }
 function check_has_interacted(_player_id){
 	for (i = 0; i < array_length(decision_manager.has_interacted_list); i++){
-		if decision_manager.has_interacted_list[i] == self.character_id {
+		if decision_manager.has_interacted_list[i] == string(self.id) {
 			self.has_interacted = true	
+			i =  array_length(decision_manager.has_interacted_list)
 		}
 	
 	}
 }
 function check_has_applied_effect(_player_id){
 	for (i = 0; i < array_length(decision_manager.applied_effect_list); i++){
-		if decision_manager.applied_effect_list[i] == self.character_id {
+		if decision_manager.applied_effect_list[i] == string(self.id) {
 			self.has_applied_effect = true	
+			i = array_length(decision_manager.applied_effect_list);
 		}
 	
 	}

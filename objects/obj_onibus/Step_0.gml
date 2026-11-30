@@ -1,0 +1,19 @@
+if(x<222){
+	x += 1
+}
+if x == 222 {
+	image_speed = 0;
+	if obj_player.y < 196{
+		obj_player.y +=1
+		obj_player.sprite_index = spr_walk_down;
+	}
+	if(obj_player.y > 195){
+		x += 1
+		obj_player.image_alpha = 0;
+		instance_create_depth(0,0,0,room_transition_manager, {target_room, target_entrance});
+	}
+	}
+if x > 222{
+	x+=1
+}
+
