@@ -13,7 +13,7 @@ desenhar_fundo();
 
 // 2) Caderno
 if (usar_sprite_caderno) {
-    // draw_sprite(spr_caderno, 0, cad_x, cad_y);   // 700 x 600
+    draw_sprite(caderno, 0, cad_x, cad_y);   
 } else {
     draw_set_color(make_color_rgb(238, 232, 212));
     draw_rectangle(cad_x, cad_y, cad_x + cad_w, cad_y + cad_h, false);
@@ -24,10 +24,6 @@ if (usar_sprite_caderno) {
     draw_set_color(c_black);
     draw_rectangle(cad_x, cad_y, cad_x + cad_w, cad_y + cad_h, true);
 }
-draw_set_color(c_black);
-draw_set_halign(fa_center);
-draw_text(cad_x + cad_w * 0.5, cad_y + 8, "CADERNO");
-draw_set_halign(fa_left);
 
 // 3) Linhas-alvo do caderno (oscilam com a mente)
 for (var si = 0; si < array_length(slots); si++) {
@@ -121,7 +117,7 @@ draw_text(30, 20, "Aula: " + string(ceil(max(0, tempo))) + "s");
 draw_set_halign(fa_right);
 draw_text(gui_w - 30, 20, "Anotações: " + string(perfeitos + oks) + "/" + string(total));
 draw_set_halign(fa_center);
-draw_text(gui_w * 0.5, 745, "Arraste as anotações do quadro até as linhas do caderno e solte quando estiverem alinhadas");
+draw_text(gui_w * 0.5, 725, "Arraste as anotações do quadro até as linhas do caderno e solte quando estiverem alinhadas");
 draw_set_halign(fa_left);
 
 // 9) Tela de resultado

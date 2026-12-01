@@ -1,1 +1,1 @@
-minigame = obj_mng_d4
+minigame = obj_mng_d1

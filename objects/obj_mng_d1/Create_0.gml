@@ -70,15 +70,15 @@ if (usar_filtro_audio) {                                   // [AUDIO]
 // --- Quadro (esquerda): onde as anotações aparecem -----------
 lanes_n = 6;
 lane_x  = 260;
-lane_y0 = 150;
+lane_y0 = 200;
 lane_dy = 85;
 nota_w  = 300;
 nota_h  = 44;
 
 // --- Caderno (direita): linhas onde alinhar as anotações -----
-cad_x = 600;  cad_y = 90;  cad_w = 700;  cad_h = 600;
+cad_x = 600;  cad_y = 83.333;  cad_w = 700;  cad_h = 600;
 slots = [];
-for (var i = 0; i < 6; i++) {
+for (var i = 0; i < 5; i++) {
     array_push(slots, {
         bx: 950,  by: 190 + i * 90,     // posição base
         x:  950,  y:  190 + i * 90,     // posição atual (oscila)
@@ -123,14 +123,14 @@ interr_resta = 0;
 interr_box   = { x1: 700, y1: 230, x2: 1200, y2: 340 };
 
 surf = -1;                      // surface onde a cena é desenhada (para o fade-out)
-usar_sprite_fundo   = false;    // troque para true quando tiver o sprite de fundo
-usar_sprite_caderno = false;
-usar_sprite_nota    = false;
+usar_sprite_fundo   = true;    // troque para true quando tiver o sprite de fundo
+usar_sprite_caderno = true;
+usar_sprite_nota    = true;
 
 // --- Fundo placeholder (substituir por sprite depois) -------
 desenhar_fundo = function() {
     if (usar_sprite_fundo) {
-        // draw_sprite(spr_bg_anotacoes, 0, 0, 0);   // 1366 x 768
+        draw_sprite(quadro, 0, 0, 0);   // 1366 x 768
         return;
     }
     draw_set_alpha(1);
@@ -165,7 +165,7 @@ desenha_nota = function(_n, _destaque) {
     var _y2 = _n.y + nota_h * 0.5;
 
     if (usar_sprite_nota) {
-        // draw_sprite(spr_nota, 0, _n.x, _n.y);   // 300 x 44, origem no centro
+       draw_sprite(nota, 0, _n.x, _n.y);   // 300 x 44, origem no centro
     } else {
         if (_n.estado == 2)    draw_set_color(make_color_rgb(190, 235, 190));
         else if (_destaque)    draw_set_color(make_color_rgb(255, 252, 175));
