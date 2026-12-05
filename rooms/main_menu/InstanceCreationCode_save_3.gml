@@ -1,4 +1,4 @@
-target_room = room_start
+target_room = room_casa_inicio_d1
 target_entrance = entrance_house
 load_game_function = load_game(3)
 

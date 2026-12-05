@@ -72,29 +72,39 @@ if (estado == "jogando") {
     draw_set_halign(fa_center);
     draw_text(_bx + _bw * 0.5, _by + _bh + 6, alinhado ? "SINAL ESTÁVEL" : "SINAL INSTÁVEL");
 
-    // 6) Botões giratórios
+    // 6) Botões giratórios (placeholder, ou sprites se ativado)
     for (var i = 0; i < array_length(dials); i++) {
-        var _d = dials[i];
-        draw_set_color(make_color_rgb(40, 44, 52));
-        draw_circle(_d.x, _d.y, _d.r, false);
-        draw_set_color(c_white);
-        draw_circle(_d.x, _d.y, _d.r, true);
+        var _d  = dials[i];
+        var _ap = dial_inicio - dial_varredura * _d.v;     // ângulo atual do ponteiro
 
-        for (var m = 0; m <= 10; m++) {
-            var _am = dial_inicio - dial_varredura * (m / 10);
-            draw_line(_d.x + lengthdir_x(_d.r - 4, _am),  _d.y + lengthdir_y(_d.r - 4, _am),
-                      _d.x + lengthdir_x(_d.r + 10, _am), _d.y + lengthdir_y(_d.r + 10, _am));
+        if (usar_sprite_botao) {
+            // Base do botão (parte fixa, com as marcas). Subimagem: 0 = rádio, 1 = respiração
+            // draw_sprite(spr_botao_base, i, _d.x, _d.y);                // 170 x 170, origem no centro
+            // Ponteiro (gira com o valor). No sprite, ele aponta para a direita
+            // draw_sprite_ext(spr_botao_ponteiro, i, _d.x, _d.y, 1, 1, _ap, (i == arrastando) ? c_yellow : c_white, 1);
+        } else {
+            draw_set_color(make_color_rgb(40, 44, 52));
+            draw_circle(_d.x, _d.y, _d.r, false);
+            draw_set_color(c_white);
+            draw_circle(_d.x, _d.y, _d.r, true);
+
+            for (var m = 0; m <= 10; m++) {
+                var _am = dial_inicio - dial_varredura * (m / 10);
+                draw_line(_d.x + lengthdir_x(_d.r - 4, _am),  _d.y + lengthdir_y(_d.r - 4, _am),
+                          _d.x + lengthdir_x(_d.r + 10, _am), _d.y + lengthdir_y(_d.r + 10, _am));
+            }
+
+            draw_set_color((i == arrastando) ? c_yellow : c_orange);
+            draw_line_width(_d.x, _d.y, _d.x + lengthdir_x(_d.r - 10, _ap), _d.y + lengthdir_y(_d.r - 10, _ap), 5);
+            draw_circle(_d.x, _d.y, 8, false);
         }
 
-        var _ap = dial_inicio - dial_varredura * _d.v;
-        draw_set_color((i == arrastando) ? c_yellow : c_orange);
-        draw_line_width(_d.x, _d.y, _d.x + lengthdir_x(_d.r - 10, _ap), _d.y + lengthdir_y(_d.r - 10, _ap), 5);
-        draw_circle(_d.x, _d.y, 8, false);
-
-        draw_set_color(c_white);
-        draw_set_halign(fa_center);
-        draw_text(_d.x, _d.y + _d.r + 22, _d.nome);
-        draw_text(_d.x, _d.y + _d.r + 42, "(" + _d.sub + ")");
+        if (mostrar_rotulos) {
+            draw_set_color(c_white);
+            draw_set_halign(fa_center);
+            draw_text(_d.x, _d.y + _d.r + 22, _d.nome);
+            draw_text(_d.x, _d.y + _d.r + 42, "(" + _d.sub + ")");
+        }
     }
 
     // 7) Barra de crise (topo)

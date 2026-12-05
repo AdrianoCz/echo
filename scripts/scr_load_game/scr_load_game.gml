@@ -3,7 +3,7 @@ function load_game(index){
         saved_index: index
     };
     return method(_context, function a(){ 
-        target_room = room_start;
+        target_room = room_casa_inicio_d1;
         target_entrance = entrance_house;
         
 		

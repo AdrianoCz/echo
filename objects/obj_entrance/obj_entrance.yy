@@ -26,7 +26,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"target_room","filters":[],"listItems":[],"multiselect":false,"name":"target_room","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"room_start","path":"rooms/room_start/room_start.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"room_start","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"target_room","filters":[],"listItems":[],"multiselect":false,"name":"target_room","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"room_casa_inicio_d1","path":"rooms/room_casa_inicio_d1/room_casa_inicio_d1.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"room_casa_inicio_d1","varType":5,},
     {"$GMObjectProperty":"v2","%Name":"target_entrance","filters":[],"listItems":[],"multiselect":false,"name":"target_entrance","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"noone","varType":4,},
     {"$GMObjectProperty":"v2","%Name":"condition","filters":[],"listItems":[],"multiselect":false,"name":"condition","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"noone","varType":0,},
   ],

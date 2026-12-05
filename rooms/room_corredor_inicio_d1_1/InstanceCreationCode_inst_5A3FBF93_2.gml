@@ -1,0 +1,1 @@
+do_interaction = function(){change_sanity(-5); show_debug_message(decision_manager.sanity)}
