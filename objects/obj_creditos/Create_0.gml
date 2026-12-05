@@ -60,9 +60,9 @@ indice_slide = 0;
 timer = tempo_espera_inicial;
 
 // --- CORES ---
-cor_fundo = #1B1F2A;
+cor_fundo = c_black;
 cor_nome  = c_white;
-cor_cargo = #8E9AAF;
+cor_cargo = c_dkgray;
 
 function obter_duracao_slide(_tipo) {
     switch (_tipo) {
