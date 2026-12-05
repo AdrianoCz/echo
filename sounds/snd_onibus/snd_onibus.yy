@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.15104309,
+  "duration":9.552018,
   "exportDir":"",
   "name":"snd_onibus",
   "parent":{
