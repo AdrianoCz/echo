@@ -40,6 +40,7 @@
     {"$GMObjectProperty":"v2","%Name":"on_interaction_effect","filters":[],"listItems":[],"multiselect":false,"name":"on_interaction_effect","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"nofunc\"","varType":4,},
     {"$GMObjectProperty":"v2","%Name":"has_applied_effect","filters":[],"listItems":[],"multiselect":false,"name":"has_applied_effect","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"character_id","filters":[],"listItems":[],"multiselect":false,"name":"character_id","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"\"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"can_talk_validation","filters":[],"listItems":[],"multiselect":false,"name":"can_talk_validation","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"\"","varType":4,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

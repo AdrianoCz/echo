@@ -17,7 +17,7 @@ if (mouse_check_button_pressed(mb_left)) {
         }
         
         if (mx >= cx - (bw/2) && mx <= cx + (bw/2) && my >= sair_y1 && my <= sair_y1 + bh) {
-		  game_end()
+		  game_restart()
         }
     }
     

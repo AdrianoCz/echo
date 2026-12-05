@@ -9,7 +9,7 @@ tempo_espera_inicial = 3.8 * _fps; // Tela vazia antes de tocar a música e abri
 tempo_logo           = 10 * _fps; // Quanto tempo o logo fica na tela
 tempo_slide_pessoa   = 3.5 * _fps; // Quanto tempo cada participante fica na tela
 tempo_pausa_vazia    = 0.8 * _fps; // Tela limpa/vazia entre um item e outro
-tempo_slide_final    = 3.0 * _fps; // Tempo do último slide ("Obrigado por jogar!")
+tempo_slide_final    = 9999999999999999999999.0 * _fps; // Tempo do último slide ("Obrigado por jogar!")
 
 // --- ÁUDIO ---
 musica_creditos = snd_creditos; // Nome do seu asset de áudio
@@ -34,23 +34,48 @@ slides = [
     },
     {
         tipo: "PESSOA",
-        nome: "Adriano Rocha",
-        cargo: "Programação e design de som"
+        nome: "Adriano Cezar Gomes Rodrigues da Rocha",
+        cargo: "Programação e Design de som"
     },
     {
         tipo: "PESSOA",
-        nome: "Ana Carolina",
+        nome: "Ana Carolina Santos Moreira da Silva",
         cargo: "Arte e Direção Artística"
     },
     {
         tipo: "PESSOA",
-        nome: "Maria Clara Rodrigues",
+        nome: "Maria Clara Leandro Lima Rodrigues",
         cargo: "Roteiro e Direção de história"
+    },
+	 {
+        tipo: "PESSOA",
+        nome: "Victória Fabriscia Ferreira de Moraes",
+        cargo: "Consultoria de arte"
+    },
+	{
+        tipo: "PESSOA",
+        nome: "Bruno Pinho de Moraes",
+        cargo: "Consultoria geral"
+    },
+	{
+        tipo: "PESSOA",
+        nome: "Rafael Delforge Samy Fernandes",
+        cargo: "Consultoria geral"
+    },
+		{
+        tipo: "PESSOA",
+        nome: "'Tá muito bonito o jogo'",
+        cargo: "Review de Olavo Menezes"
+    },
+		{
+        tipo: "PESSOA",
+        nome: "Sementes Anhanguera",
+        cargo: "Um oferecimento de:"
     },
     {
         tipo: "FINAL",
         nome: "Obrigado por jogar!",
-        cargo: "Desenvolvido no GameMaker"
+        cargo: ""
     }
 ];
 
