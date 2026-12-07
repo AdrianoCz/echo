@@ -4,6 +4,8 @@ meter_y = 32;
 meter_w = 135;
 meter_h = 65;
 
+global.sala_d1_can_enter = true;
+global.d1_finnished = false
 
 sanity = 100;
 max_sanity = 100;

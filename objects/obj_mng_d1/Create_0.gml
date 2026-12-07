@@ -6,7 +6,7 @@
 // Como criar:
 //   var _m = instance_create_depth(0, 0, -1000, obj_minigame_anotacoes);
 //   _m.dia = global.dia;   // opcional (1 a 5)
-
+global.mng_d1_completed = false
 
 dot_cycle_counter = 0;
 dot = 1
@@ -35,9 +35,9 @@ pen_descuidado = 5;                 // mente perdida ao soltar torto demais
 pen_expirada   = 10;                 // mente perdida ao deixar uma anotação sumir
 pen_interrupcao = 5;                // mente perdida ao ignorar o garoto
 
-tol_perfeito = 20;    // distância (px) para contar como perfeito
-tol_ok       = 50;		// distância (px) para contar como ok
-tol_solta    = 120;   // acima disso a nota só volta para o quadro, sem punição
+tol_perfeito = 15;    // distância (px) para contar como perfeito
+tol_ok       = 40;		// distância (px) para contar como ok
+tol_solta    = 70;   // acima disso a nota só volta para o quadro, sem punição
 
 vida_nota       = max(6, 12 - dia * 0.8);   // segundos até o professor apagar a anotação
 tempo_colocada  = 2.5;                      // segundos que a nota fica no caderno
@@ -45,12 +45,12 @@ spawn_min       = 1.4;                      // intervalo entre anotações (segu
 spawn_max       = 2.4;
 
 // Variação de sanidade (change_sanity) conforme o desempenho
-aproveit_otimo   = 0.8;    // % de anotações alinhadas para o resultado ótimo
+aproveit_otimo   = 0.7;    // % de anotações alinhadas para o resultado ótimo
 aproveit_medio   = 0.5;
-sanidade_otimo   = 5;
+sanidade_otimo   = 20;
 sanidade_medio   = 0;
-sanidade_ruim    = -10;
-sanidade_perdeu  = -15;    // a mente chegou a 0 antes do fim da aula
+sanidade_ruim    = -20;
+sanidade_perdeu  = -20;    // a mente chegou a 0 antes do fim da aula
 
 // --- Áudio: som abafado conforme a mente piora --------------
 // Requer GameMaker 2022.8 ou mais novo. Se der erro em "AudioEffectType",

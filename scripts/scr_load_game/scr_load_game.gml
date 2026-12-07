@@ -17,6 +17,16 @@ function load_game(index){
 		decision_manager.sanity = things.curr_sanity
 		decision_manager.curr_room = things.curr_room;
 		decision_manager.target_entrance = things.target_entrance
+
+		if (variable_struct_exists(things, "global_save") && is_struct(things.global_save)) {
+			var _names = variable_struct_get_names(things.global_save);
+			for (var i = 0; i < array_length(_names); i++) {
+				var _key = _names[i];
+				if (!string_starts_with(_key, "__")) {
+					variable_global_set(_key, variable_struct_get(things.global_save, _key));
+				}
+			}
+		}
 		
         buffer_delete(buffer);
     }); 	

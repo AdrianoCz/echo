@@ -1,3 +1,4 @@
+
 if(can_talk_validation != ""){
 	can_talk_validation()
 }

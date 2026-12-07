@@ -103,7 +103,7 @@ if (estado == "jogando") {
                         mente += bonus_perfeito;
                         add_feedback(_alvo.x, _alvo.y - 40, "Perfeito!", c_lime);
                     } else {
-                        oks += 0.5;
+                        oks += 0.75;
                         mente += bonus_ok;
                         add_feedback(_alvo.x, _alvo.y - 40, "Ok", c_yellow);
                     }
@@ -195,7 +195,7 @@ if (estado == "jogando") {
     }
 
 } else if (estado == "fim") {
-
+	global.mng_d1_completed = true;
     // Tela de resultado com fade-out nos últimos segundos
     fim_timer -= _dt;
     fade_alpha = clamp(fim_timer / fade_duracao, 0, 1);
