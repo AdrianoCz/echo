@@ -1,4 +1,4 @@
-action = function(){if(global.sala_d1_can_enter == false){
+action = function(){if(global.d2_finnished = true){
 	instance_destroy();
 }
 }

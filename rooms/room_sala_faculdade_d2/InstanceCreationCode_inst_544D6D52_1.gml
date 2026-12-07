@@ -1,1 +1,1 @@
-condition = mng_d1
+condition = mng_d2
