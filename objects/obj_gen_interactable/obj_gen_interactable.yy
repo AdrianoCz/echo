@@ -34,6 +34,9 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"do_interaction","filters":[],"listItems":[],"multiselect":false,"name":"do_interaction","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"\"","varType":4,},
     {"$GMObjectProperty":"v2","%Name":"check","filters":[],"listItems":[],"multiselect":false,"name":"check","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"\"","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"interacts","filters":[],"listItems":[],"multiselect":false,"name":"interacts","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"has_interacted","filters":[],"listItems":[],"multiselect":false,"name":"has_interacted","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"interaction_text","filters":[],"listItems":[],"multiselect":false,"name":"interaction_text","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"\"","varType":2,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

@@ -4,9 +4,10 @@
 		layer_set_fx("Deco", _fx);
 
 can_talk_validation = function(){
-	if (obj_player.currently_talking = self.id){
-		
+	if (has_interacted){
 		layer_clear_fx("Deco");
-	} 
-	
+	}
+
 }
+interacts = true;
+interaction_text = "7 chamadas perdidas - mãe - 'droga... esqueci de ligar de manhã.'"

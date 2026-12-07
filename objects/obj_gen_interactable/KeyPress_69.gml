@@ -3,3 +3,9 @@ if (do_interaction != "") {
 	do_interaction();
 	}
 	}
+if (interacts){
+	if(!instance_exists(obj_inspecao)){
+	instance_create_depth(0,0, 1, obj_inspecao, {text: interaction_text})
+	has_interacted = true;
+	}
+}
