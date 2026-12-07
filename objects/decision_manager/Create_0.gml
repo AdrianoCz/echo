@@ -6,6 +6,13 @@ meter_h = 65;
 
 global.sala_d1_can_enter = true;
 global.d1_finnished = false
+global.d2_finnished = false
+global.d3_finnished = false
+global.d4_finnished = false
+global.d5_finnished = false
+
+
+
 
 sanity = 100;
 max_sanity = 100;

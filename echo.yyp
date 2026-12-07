@@ -65,6 +65,7 @@
     {"link":"io.gamemaker.gm_effect_windblown_particles-1.0.0","name":"io.gamemaker.gm_effect_windblown_particles-1.0.0","path":"io.gamemaker.gm_effect_windblown_particles-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_blocks-1.0.0","name":"io.gamemaker.gm_filter_blocks-1.0.0","path":"io.gamemaker.gm_filter_blocks-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_rgbnoise-1.0.0","name":"io.gamemaker.gm_filter_rgbnoise-1.0.0","path":"io.gamemaker.gm_filter_rgbnoise-1.0.0.yyp",},
+    {"link":"io.gamemaker.gm_filter_hue-1.0.0","name":"io.gamemaker.gm_filter_hue-1.0.0","path":"io.gamemaker.gm_filter_hue-1.0.0.yyp",},
   ],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"arrow.ase","CopyToMask":-1,"filePath":"datafiles","name":"arrow.ase","resourceType":"GMIncludedFile","resourceVersion":"2.0",},

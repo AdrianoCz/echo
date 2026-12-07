@@ -102,11 +102,13 @@ if (estado == "jogando") {
         fim_texto = "Você não consegue mais ouvir a aula...";
         fim_timer = duracao_resultado;
         aplica_resultado();
+		global.d2_finnished = 2;
     } else if (tempo <= 0) {
         estado = "fim";
         fim_texto = (colapsos == 0) ? "Você manteve o foco." : "A aula acabou. Mal dá pra lembrar dela.";
         fim_timer = duracao_resultado;
         aplica_resultado();
+		global.d2_finnished = 2;
     }
 
 } else {
