@@ -1,0 +1,1 @@
+do_interaction = change_sanity(25);

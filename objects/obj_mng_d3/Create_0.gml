@@ -68,7 +68,7 @@ espelho_t   = 0;
 sanidade_aplicada = false;
 
 usar_sprite_fundo   = true;   // troque para true quando tiver o sprite de fundo
-usar_sprite_espelho = false;   // troque para true quando tiver os sprites do espelho
+usar_sprite_espelho = true;   // troque para true quando tiver os sprites do espelho
 usar_sprite_botao   = true;   // troque para true quando tiver os sprites dos botões giratórios
 mostrar_rotulos     = true;    // false se o nome dos botões (RÁDIO / RESPIRAÇÃO) já estiver no sprite
 

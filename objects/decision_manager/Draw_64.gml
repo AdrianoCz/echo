@@ -1,9 +1,5 @@
 if(room != main_menu && !is_paused) {
-draw_set_color(#272C3B);
-draw_rectangle(meter_x, meter_y, meter_x + meter_w, meter_y + meter_h, false);
-
-draw_set_color(#1B1F2A);
-draw_rectangle(meter_x, meter_y, meter_x + meter_w, meter_y + meter_h, true);
+draw_sprite(FUNDOSANIDADE215, 0, meter_x, meter_y)
 
 // 2. Draw Subtle Center Baseline
 var _mid_y = meter_y + (meter_h * 0.5);

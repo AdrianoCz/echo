@@ -37,18 +37,18 @@ function enfrentamento_dados() {
         // tipo:  "memoria" (azul) ou "dialogo" (âmbar)  [opcional, padrão "memoria"]
         // x, y:  posição do centro do nó na tela
         fragmentos: [
-            { id: "mae",          tipo: "dialogo", x: 220,  y: 230, texto: "Mãe de Íris: “Você não tem culpa.”" },
+            { id: "mae",          tipo: "dialogo", x: 220,  y: 230, texto: "Mãe de Íris: 'Você não tem culpa.'" },
             { id: "chuva",        tipo: "memoria", x: 520,  y: 230, texto: "A chuva forte daquela tarde" },
-            { id: "nunca_gostei", tipo: "dialogo", x: 820,  y: 230, texto: "“Eu nunca gostei dela de verdade.”" },
+            { id: "nunca_gostei", tipo: "dialogo", x: 820,  y: 230, texto: "'Eu nunca gostei dela de verdade.'" },
             { id: "ligacao",      tipo: "memoria", x: 1120, y: 230, texto: "A ligação que ninguém atendeu" },
 
             { id: "celular",      tipo: "memoria", x: 220,  y: 390, texto: "O celular vibrando sobre a mesa" },
             { id: "funeral",      tipo: "memoria", x: 520,  y: 390, texto: "O funeral, do lado de fora da porta" },
-            { id: "convite",      tipo: "dialogo", x: 820,  y: 390, texto: "Íris: “Me espera no portão da biblioteca?”" },
-            { id: "culpa_dela",   tipo: "dialogo", x: 1120, y: 390, texto: "“Íris foi embora porque quis.”" },
+            { id: "convite",      tipo: "dialogo", x: 820,  y: 390, texto: "Íris: 'Me espera no portão da biblioteca?'" },
+            { id: "culpa_dela",   tipo: "dialogo", x: 1120, y: 390, texto: "'Íris foi embora porque quis.'" },
 
-            { id: "nao_aconteceu", tipo: "dialogo", x: 220, y: 550, texto: "“Isso nunca aconteceu.”" },
-            { id: "resposta",     tipo: "dialogo", x: 520,  y: 550, texto: "Amélie: “Já vou, só mais cinco minutos...”" },
+            { id: "nao_aconteceu", tipo: "dialogo", x: 220, y: 550, texto: "'Isso nunca aconteceu.'" },
+            { id: "resposta",     tipo: "dialogo", x: 520,  y: 550, texto: "Amélie: 'Já vou, só mais cinco minutos...'" },
             { id: "hospital",     tipo: "memoria", x: 820,  y: 550, texto: "O corredor frio do hospital" }
         ],
 

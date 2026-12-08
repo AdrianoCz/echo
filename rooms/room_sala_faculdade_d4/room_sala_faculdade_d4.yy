@@ -80,7 +80,7 @@
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_2FF5F52_1_1_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_2FF5F52_1_1_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.25,"scaleY":1.25,"spriteId":{"name":"professoridle1_sheet","path":"sprites/professoridle1_sheet/professoridle1_sheet.yy",},"x":34.0,"y":44.0,},
       ],"depth":800,"effectEnabled":true,"effectType":"_filter_whitenoise","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_1","properties":[
         {"name":"g_WhiteNoiseIntensity","type":0,"value":"1",},
-        {"name":"g_WhiteNoiseAnimation","type":0,"value":"0",},
+        {"name":"g_WhiteNoiseAnimation","type":0,"value":"0.45",},
         {"name":"g_WhiteNoiseTexture","type":2,"value":"_filter_whitenoise_noise",},
       ],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"back_assets","assets":[

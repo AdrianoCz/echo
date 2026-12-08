@@ -10,6 +10,7 @@ surface_set_target(surf);
 draw_clear_alpha(c_black, 1);
 gpu_set_colorwriteenable(true, true, true, false);   // mantém a surface 100% opaca
 
+draw_set_font(font_npc_name)
 // 1) Fundo
 desenhar_fundo();
 

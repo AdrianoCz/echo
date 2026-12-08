@@ -292,6 +292,5 @@ desenhar_fundo = function() {
     }
     draw_set_color(c_white);
     draw_set_halign(fa_center);
-    draw_text(gui_w * 0.5, 130, "[ PLACEHOLDER - fundo 1366x768 ]");
     draw_set_halign(fa_left);
 };

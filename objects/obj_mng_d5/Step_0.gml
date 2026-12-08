@@ -67,9 +67,10 @@ if (estado == "jogando") {
 		target_room = good_ending;
 		target_entrance = entrance_good_ending;
 		instance_create_depth(0,0,0,room_transition_manager, {target_room, target_entrance});
-	} else if (sanidade <50){
+	} else if (decision_manager.sanity <50){
 		target_room = bad_ending;
 		target_entrance = entrance_bad_ending;
+		instance_create_depth(0,0,0,room_transition_manager, {target_room, target_entrance});
 	}
     if (fim_timer <= 0) {
         estado  = "fechado";     // garante que nada mais é desenhado

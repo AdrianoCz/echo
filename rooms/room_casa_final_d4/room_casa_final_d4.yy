@@ -38,7 +38,6 @@
     {"name":"entrance_casa_final_d4","path":"rooms/room_casa_final_d4/room_casa_final_d4.yy",},
     {"name":"inst_28295DB6_1_1_1","path":"rooms/room_casa_final_d4/room_casa_final_d4.yy",},
     {"name":"only1","path":"rooms/room_casa_final_d4/room_casa_final_d4.yy",},
-    {"name":"inst_478FDA44","path":"rooms/room_casa_final_d4/room_casa_final_d4.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -75,9 +74,6 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"propertyId":{"name":"target_room","path":"objects/obj_entrance/obj_entrance.yy",},"resource":{"name":"room_casa_inicio_d1","path":"rooms/room_casa_inicio_d1/room_casa_inicio_d1.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"room_casa_inicio_d5",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"propertyId":{"name":"target_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"entrance_house_d5",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":84.0,"y":106.0,},
-        {"$GMRInstance":"v4","%Name":"inst_478FDA44","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_478FDA44","objectId":{"name":"sumonador_3000_de_minigames","path":"objects/sumonador_3000_de_minigames/sumonador_3000_de_minigames.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"sumonador_3000_de_minigames","path":"objects/sumonador_3000_de_minigames/sumonador_3000_de_minigames.yy",},"propertyId":{"name":"minigame","path":"objects/sumonador_3000_de_minigames/sumonador_3000_de_minigames.yy",},"resource":{"name":"obj_mng_d3","path":"objects/obj_mng_d3/obj_mng_d3.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"obj_mng_d3",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":240.0,"y":122.0,},
       ],"layers":[],"name":"Collision","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_63A3F88D1_1_1_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_63A3F88D1_1_1_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":31.5,"spriteId":{"name":"waltop2","path":"sprites/waltop2/waltop2.yy",},"x":416.0,"y":34.0,},

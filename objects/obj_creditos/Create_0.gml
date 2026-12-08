@@ -69,8 +69,8 @@ slides = [
     },
 		{
         tipo: "PESSOA",
-        nome: "Sementes Anhanguera",
-        cargo: "Um oferecimento de:"
+        nome: "Ligue 188",
+        cargo: "Centro de Valorização da Vida"
     },
     {
         tipo: "FINAL",
