@@ -80,11 +80,13 @@ if (estado == "corredor") {
     // --- Tempo limite da rodada: não achou a porta correta a tempo ---
     if (estado == "corredor" && tempo_rodada <= 0) {
         if (registra_erro(gui_w * 0.5, "Tempo esgotado! O corredor se alongou.")) nova_rodada();
-    }
+		global.d4_finnished = true;
+	}
 
     // --- Tempo total esgotado ---
     if (estado == "corredor" && tempo <= 0) {
         termina_corredor(false);
+		global.d4_finnished = true;
     }
 
 } else if (estado == "fim") {
@@ -95,6 +97,7 @@ if (estado == "corredor") {
     if (fim_timer <= 0) {
         estado  = "fechado";     // garante que nada mais é desenhado
         visible = false;
+		instance_create_depth(0,0,0,room_transition_manager, {target_room, target_entrance});
         instance_destroy();
     }
 }

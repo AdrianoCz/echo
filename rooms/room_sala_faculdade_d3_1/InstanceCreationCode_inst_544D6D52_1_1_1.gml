@@ -1,1 +1,0 @@
-condition = mng_d2

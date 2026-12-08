@@ -79,7 +79,7 @@ if (estado == "jogando") {
 
         if (usar_sprite_botao) {
             // Base do botão (parte fixa, com as marcas). Subimagem: 0 = rádio, 1 = respiração
-            // draw_sprite(spr_botao_base, i, _d.x, _d.y);                // 170 x 170, origem no centro
+            draw_sprite(botao, 0, _d.x, _d.y);                // 170 x 170, origem no centro
             // Ponteiro (gira com o valor). No sprite, ele aponta para a direita
             // draw_sprite_ext(spr_botao_ponteiro, i, _d.x, _d.y, 1, 1, _ap, (i == arrastando) ? c_yellow : c_white, 1);
         } else {

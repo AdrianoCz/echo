@@ -85,12 +85,12 @@ escuro        = 0;      // alpha do "apagão" das luzes
 escuro_alvo   = 0;
 flicker_timer = 1;
 flash         = 0;      // flash branco ao colapsar
-usar_sprite_fundo = false;   // troque para true quando tiver o sprite
+usar_sprite_fundo = true;   // troque para true quando tiver o sprite
 
 // --- Fundo placeholder (substituir por sprite depois) -------
 desenhar_fundo = function() {
     if (usar_sprite_fundo) {
-        // draw_sprite(spr_bg_filtro_atencao, 0, 0, 0);   // 1366 x 768
+       draw_sprite(fundominigamefiltrosemobagulhoazul, 0, 0, 0);   // 1366 x 768
         return;
     }
     // Parede / sala

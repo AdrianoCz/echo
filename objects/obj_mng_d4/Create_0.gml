@@ -8,6 +8,9 @@
 //   var _m = instance_create_depth(0, 0, -1000, obj_minigame_corredor);
 //   _m.dia = global.dia;   // opcional (1 a 5)
 stop_player();
+layer_clear_fx("efeito")
+target_room = room_corredor_final_d4
+target_entrance = entrance_corredor_final_d4;
 
 frame = 0;
 
@@ -32,11 +35,11 @@ duracao_resultado = 3;     // segundos da tela de resultado antes de fechar
 fade_duracao      = 1;     // fade-out no final da tela de resultado
 
 // Variação de sanidade (change_sanity) conforme o desempenho
-sanidade_0_erros = 8;
-sanidade_1_erro  = 3;
-sanidade_2_erros = -3;
-sanidade_3_erros = -8;
-sanidade_falha   = -15;    // se se perdeu no corredor (tempo total esgotado ou erros demais)
+sanidade_0_erros = 5;
+sanidade_1_erro  = 0;
+sanidade_2_erros = 0;
+sanidade_3_erros = -25;
+sanidade_falha   = -25;    // se se perdeu no corredor (tempo total esgotado ou erros demais)
 
 // --- Geometria do corredor (vista de cima) -------------------
 wall_top     = 90;
@@ -77,8 +80,8 @@ fade_alpha = 1;
 feedbacks  = [];
 
 surf = -1;                      // surface onde a cena é desenhada (fade-out e tremor)
-usar_sprite_fundo  = false;     // troque para true quando tiver o sprite do corredor
-usar_sprite_porta  = false;
+usar_sprite_fundo  = true;     // troque para true quando tiver o sprite do corredor
+usar_sprite_porta  = true;
 usar_sprite_amelie = true;
 
 // --- Textos flutuantes de feedback --------------------------
@@ -159,7 +162,7 @@ desenha_sombra = function(_d) {
 // --- Porta (placeholder, ou sprite se ativado) ---------------
 desenha_porta = function(_d) {
     if (usar_sprite_porta) {
-        // draw_sprite(spr_porta_corredor, 0, _d.x, floor_top);   // 110 x 150, origem base-centro
+        draw_sprite(spr_porta_corredor, 0, _d.x, floor_top);   // 110 x 150, origem base-centro
         return;
     }
     var _x1 = _d.x - door_w * 0.5, _x2 = _d.x + door_w * 0.5;
@@ -178,7 +181,7 @@ desenha_porta = function(_d) {
 // --- Fundo do corredor (placeholder; sprite se ativado) ------
 desenhar_corredor = function() {
     if (usar_sprite_fundo) {
-        // draw_sprite(spr_bg_corredor, 0, 0, 0);   // 1366 x 768
+        draw_sprite(spr_bg_corredor, 0, 0, 0);   // 1366 x 768
         return;
     }
     var _dis = clamp(erros / max_erros, 0, 1);

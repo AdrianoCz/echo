@@ -1,15 +1,6 @@
 // obj_minigame_sintonizador - Evento CREATE
 // Fundo (sprite): 1366 x 768 px
 // Espelho (sprite opcional): 500 x 500 px, desenhado em x=433, y=134
-//
-// Como criar:
-//   var _m = instance_create_depth(0, 0, -1000, obj_minigame_sintonizador);
-//   _m.dia = global.dia;   // opcional (1 a 5)
-stop_player();
-
-// obj_minigame_sintonizador - Evento CREATE
-// Fundo (sprite): 1366 x 768 px
-// Espelho (sprite opcional): 500 x 500 px, desenhado em x=433, y=134
 // Botão giratório - base (sprite opcional): 170 x 170 px, origem no CENTRO
 //   2 subimagens: 0 = RÁDIO (frequência), 1 = RESPIRAÇÃO (amplitude)
 //   centros dos botões: (450, 590) e (916, 590); o raio de clique é dials[i].r (85)
@@ -76,15 +67,15 @@ sincronia   = 0;
 espelho_t   = 0;
 sanidade_aplicada = false;
 
-usar_sprite_fundo   = false;   // troque para true quando tiver o sprite de fundo
+usar_sprite_fundo   = true;   // troque para true quando tiver o sprite de fundo
 usar_sprite_espelho = false;   // troque para true quando tiver os sprites do espelho
-usar_sprite_botao   = false;   // troque para true quando tiver os sprites dos botões giratórios
+usar_sprite_botao   = true;   // troque para true quando tiver os sprites dos botões giratórios
 mostrar_rotulos     = true;    // false se o nome dos botões (RÁDIO / RESPIRAÇÃO) já estiver no sprite
 
 // --- Fundo placeholder (substituir por sprite depois) -------
 desenhar_fundo = function() {
     if (usar_sprite_fundo) {
-        // draw_sprite(spr_bg_sintonizador, 0, 0, 0);   // 1366 x 768
+       draw_sprite(fundo_sintonizador, 0, 0, 0);   // 1366 x 768
         return;
     }
     draw_set_alpha(1);

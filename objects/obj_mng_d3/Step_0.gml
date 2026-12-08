@@ -1,4 +1,6 @@
 // obj_minigame_sintonizador - Evento STEP
+global.can_pause = false;
+obj_player.is_paused = true;
 var _dt = min(delta_time / 1000000, 0.1);
 var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
@@ -74,10 +76,12 @@ if (estado == "jogando") {
         resultado = "vitoria";
         estado = "espelho";
         aplica_resultado();
+		global.d3_finnished = true;
     } else if (crise >= 100) {
         resultado = "derrota";
         estado = "espelho";
         aplica_resultado();
+		global.d3_finnished = true;
     }
 
 } else {
