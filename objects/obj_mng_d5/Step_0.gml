@@ -1,4 +1,7 @@
 // obj_minigame_enfrentamento - Evento STEP
+global.can_pause = false
+obj_player.is_paused = true;
+
 var _dt = min(delta_time / 1000000, 0.1);
 var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
@@ -60,6 +63,14 @@ if (estado == "jogando") {
 
     fim_timer -= _dt;
     fade_alpha = clamp(fim_timer / fade_duracao, 0, 1);
+	if(decision_manager.sanity >=50){
+		target_room = good_ending;
+		target_entrance = entrance_good_ending;
+		instance_create_depth(0,0,0,room_transition_manager, {target_room, target_entrance});
+	} else if (sanidade <50){
+		target_room = bad_ending;
+		target_entrance = entrance_bad_ending;
+	}
     if (fim_timer <= 0) {
         estado  = "fechado";     // garante que nada mais é desenhado
         visible = false;

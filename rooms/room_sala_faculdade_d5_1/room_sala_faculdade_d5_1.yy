@@ -7,7 +7,7 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_6AA942D3_1_2_2_1_1_1_1_1","path":"rooms/room_sala_faculdade_d5_1/room_sala_faculdade_d5_1.yy",},
-    {"name":"entrance_sala_faculdade_d4_1_1","path":"rooms/room_sala_faculdade_d5_1/room_sala_faculdade_d5_1.yy",},
+    {"name":"entrance_sala_faculdade_d5_1","path":"rooms/room_sala_faculdade_d5_1/room_sala_faculdade_d5_1.yy",},
     {"name":"inst_544D6D52_1_1_1_1_1","path":"rooms/room_sala_faculdade_d5_1/room_sala_faculdade_d5_1.yy",},
     {"name":"inst_1B8C7F83_1_1_1_1_1","path":"rooms/room_sala_faculdade_d5_1/room_sala_faculdade_d5_1.yy",},
     {"name":"inst_1A11C77D1_1_1_1_1","path":"rooms/room_sala_faculdade_d5_1/room_sala_faculdade_d5_1.yy",},
@@ -22,7 +22,7 @@
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Collision","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"entrance_sala_faculdade_d4_1_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"entrance_sala_faculdade_d4_1_1","objectId":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":54.5,"y":154.0,},
+        {"$GMRInstance":"v4","%Name":"entrance_sala_faculdade_d5_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"entrance_sala_faculdade_d5_1","objectId":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":54.5,"y":154.0,},
         {"$GMRInstance":"v4","%Name":"inst_544D6D52_1_1_1_1_1","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_544D6D52_1_1_1_1_1","objectId":{"name":"obj_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"propertyId":{"name":"target_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"entrance_faculdade_d4_1",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_entrance","path":"objects/obj_entrance/obj_entrance.yy",},"propertyId":{"name":"target_room","path":"objects/obj_entrance/obj_entrance.yy",},"resource":{"name":"room_corredor_faculdade_d4_1","path":"rooms/room_corredor_faculdade_d4_1/room_corredor_faculdade_d4_1.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"room_corredor_faculdade_d4_1",},

@@ -81,14 +81,7 @@ if (estado == "jogando") {
             // Base do botão (parte fixa, com as marcas). Subimagem: 0 = rádio, 1 = respiração
             draw_sprite(botao, 0, _d.x, _d.y);                // 170 x 170, origem no centro
             // Ponteiro (gira com o valor). No sprite, ele aponta para a direita
-            // draw_sprite_ext(spr_botao_ponteiro, i, _d.x, _d.y, 1, 1, _ap, (i == arrastando) ? c_yellow : c_white, 1);
-        } else {
-            draw_set_color(make_color_rgb(40, 44, 52));
-            draw_circle(_d.x, _d.y, _d.r, false);
-            draw_set_color(c_white);
-            draw_circle(_d.x, _d.y, _d.r, true);
-
-            for (var m = 0; m <= 10; m++) {
+                       for (var m = 0; m <= 10; m++) {
                 var _am = dial_inicio - dial_varredura * (m / 10);
                 draw_line(_d.x + lengthdir_x(_d.r - 4, _am),  _d.y + lengthdir_y(_d.r - 4, _am),
                           _d.x + lengthdir_x(_d.r + 10, _am), _d.y + lengthdir_y(_d.r + 10, _am));
@@ -97,7 +90,15 @@ if (estado == "jogando") {
             draw_set_color((i == arrastando) ? c_yellow : c_orange);
             draw_line_width(_d.x, _d.y, _d.x + lengthdir_x(_d.r - 10, _ap), _d.y + lengthdir_y(_d.r - 10, _ap), 5);
             draw_circle(_d.x, _d.y, 8, false);
-        }
+        
+		   // draw_sprite_ext(spr_botao_ponteiro, i, _d.x, _d.y, 1, 1, _ap, (i == arrastando) ? c_yellow : c_white, 1);
+        } else {
+            draw_set_color(make_color_rgb(40, 44, 52));
+            draw_circle(_d.x, _d.y, _d.r, false);
+            draw_set_color(c_white);
+            draw_circle(_d.x, _d.y, _d.r, true);
+
+		}
 
         if (mostrar_rotulos) {
             draw_set_color(c_white);

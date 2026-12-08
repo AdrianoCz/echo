@@ -107,7 +107,7 @@ desenhar_espelho = function(_vitoria, _a) {
     var _cx = (_x1 + _x2) * 0.5;
 
     if (usar_sprite_espelho) {
-        // draw_sprite_ext(_vitoria ? spr_espelho_vitoria : spr_espelho_derrota, 0, _x1, _y1, 1, 1, 0, c_white, _a);
+        draw_sprite_ext(_vitoria ? salacomgente : salavaziaa, 0, _x1, _y1, 1, 1, 0, c_white, _a);
         return;
     }
     draw_set_alpha(_a);

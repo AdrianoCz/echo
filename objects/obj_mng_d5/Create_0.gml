@@ -7,6 +7,9 @@
 //
 // Como criar:
 //   instance_create_depth(0, 0, -1000, obj_minigame_enfrentamento);
+stop_player();
+
+
 
 gui_w = 1366;
 gui_h = 768;
@@ -25,7 +28,7 @@ no_w = 250;  no_h = 76;
 legenda_x1 = 100;  legenda_y1 = 650;  legenda_x2 = 1266;  legenda_y2 = 745;
 
 usar_sprite_fundo = false;  // troque para true quando tiver o sprite de fundo
-usar_sprite_no    = false;  // troque para true quando tiver o sprite dos nós
+usar_sprite_no    = true;  // troque para true quando tiver o sprite dos nós
 
 // --- Auxiliar: lê um campo opcional de um struct ------------
 campo = function(_s, _nome, _padrao) {
@@ -249,7 +252,7 @@ desenha_no = function(_i) {
     var _sub  = _n.conectado ? 2 : ((_i == hover || _i == origem || _dest) ? 1 : 0);
 
     if (usar_sprite_no) {
-        // draw_sprite(spr_no_fragmento, _sub, _x, _y);   // 250 x 76, origem no centro
+        draw_sprite(botao_d5, _sub, _x, _y);   // 250 x 76, origem no centro
     } else {
         var _cor = (_n.tipo == "dialogo") ? make_color_rgb(130, 95, 55) : make_color_rgb(55, 85, 130);
         if (_sub == 2) _cor = merge_color(_cor, make_color_rgb(60, 140, 90), 0.6);
