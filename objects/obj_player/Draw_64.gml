@@ -1,3 +1,53 @@
+if (!is_paused)
+{
+    var _show = false;
+
+    // Entrance: show if it has no condition, or the condition has been interacted with
+    var _ent = instance_place(x, y, obj_entrance);
+    if (_ent != noone)
+    {
+        if (_ent.condition == noone || _ent.condition.has_interacted)
+        {
+            _show = true;
+        }
+    }
+
+    // Generic interactable: show only if not interacted with yet
+    var _gen = instance_place(x, y, obj_gen_interactable);
+    if (_gen != noone && !_gen.has_interacted)
+    {
+        _show = true;
+    }
+
+    // NPC: show only if not interacted with and not blocked
+    var _npc = instance_place(x, y, obj_npc);
+    if (_npc != noone && !_npc.has_interacted && !_npc.interaction_blocked)
+    {
+        _show = true;
+    }
+
+    if (_show)
+    {
+        var _cam = view_camera[0];
+        var _sx = display_get_gui_width() / camera_get_view_width(_cam);
+        var _sy = display_get_gui_height() / camera_get_view_height(_cam);
+
+        var _gx = ((bbox_left + bbox_right) / 2 - camera_get_view_x(_cam)) * _sx;
+        var _gy = (bbox_top - 4 - camera_get_view_y(_cam)) * _sy;
+		
+		draw_set_font(font_npc_name);
+        draw_set_halign(fa_center);
+        draw_set_valign(fa_bottom);
+        draw_set_color(c_yellow);
+
+        draw_text(_gx, _gy, "[E]");
+
+        // reset
+        draw_set_halign(fa_left);
+        draw_set_valign(fa_top);
+        draw_set_color(c_white);
+    }
+}
 if (last_text_line != current_text_line){
 	current_text_index = 0;
 	last_text_line = current_text_line

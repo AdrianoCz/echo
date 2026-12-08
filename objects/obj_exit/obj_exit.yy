@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"obj_exit",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_exit",
   "overriddenProperties":[],
@@ -32,5 +34,5 @@
     "path":"sprites/spr_collision_exit/spr_collision_exit.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }
